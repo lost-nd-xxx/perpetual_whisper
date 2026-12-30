@@ -1,5 +1,4 @@
 charset,UTF-8
-file,developer_options.txt0a10830176cd57f48e9d63ed8c84ccd3size=226date=2012-12-21T00:00:00
 file,ghost/master/descript.txt06f1c0eb0ae59d9dd3578459ecbce86csize=387date=2012-12-21T00:00:00
 file,ghost/master/dic/emerg/yaya_emerg_dic.dicafd0b1b5b1651c40b167a9a766b354fdsize=641date=2012-12-21T00:00:00
 file,ghost/master/dic/normal/yaya_aitalk.dic7b5a2e89af28e657cf1e5458cd2de311size=11716date=2012-12-21T00:00:00
@@ -15,12 +14,12 @@ file,ghost/master/dic/system/yaya_base/_loading_order.txt9c350c2c9c08f635bff5ea
 file,ghost/master/dic/system/yaya_base/compatible.dic4f8b1e8c8c08dc44e70b1bd4f52a1affsize=4297date=2012-12-21T00:00:00
 file,ghost/master/dic/system/yaya_base/config.dic44707dafa1e7e605e2816ca68c2a84f9size=2592date=2012-12-21T00:00:00
 file,ghost/master/dic/system/yaya_base/optional.dicff4da728a656a8aa6a38939e654c51f2size=9953date=2012-12-21T00:00:00
-file,ghost/master/dic/system/yaya_base/shiori3.dic03d892b84cb33d77167ccb74308ebb37size=55026date=2012-12-21T00:00:00
+file,ghost/master/dic/system/yaya_base/shiori3.dic6711aa1268d0909fd6593cf0369a5493size=71837date=2012-12-21T00:00:00
 file,ghost/master/perpetual_check.ico85da31fb35f63113a4679e321f9292ebsize=318date=2012-12-21T00:00:00
 file,ghost/master/readme-original.txtca7ca11cf43709352523e72259116a8asize=588date=2012-12-21T00:00:00
 file,ghost/master/readme-yaya.txt3efc5e23d39cdd8961f3a668ed0e1276size=2399date=2012-12-21T00:00:00
 file,ghost/master/system_config.txt16a937f1675e36c36a53f99ef749fe0dsize=681date=2012-12-21T00:00:00
-file,ghost/master/yaya.dllb2d3b6472fb17b9810ad7c82312b032dsize=880640date=2012-12-21T00:00:00
+file,ghost/master/yaya.dll501a25f93c603e870f27d16fed93884csize=2248704date=2012-12-21T00:00:00
 file,ghost/master/yaya.txtfe1cb16869dfd92a272d73c9b7a3cbdcsize=1992date=2012-12-21T00:00:00
 file,ghost/master/yaya_emerg.txte442c05c28c759bfcee6e89f5e6a5e9asize=1054date=2012-12-21T00:00:00
 file,install.txtfa7d1eb626258ba841c4b326892a6884size=182date=2012-12-21T00:00:00
@@ -52,7 +51,7 @@ file,whisper_from_inside/balloons0.png8946510d6a8a9ed2414fdf8e987b5318size=122
 file,whisper_from_inside/balloons1.png8946510d6a8a9ed2414fdf8e987b5318size=1224date=2012-12-21T00:00:00
 file,whisper_from_inside/balloons2.png69ee00c2be9e0eea94ba0dd8f8a57ff6size=598date=2012-12-21T00:00:00
 file,whisper_from_inside/balloons3.png69ee00c2be9e0eea94ba0dd8f8a57ff6size=598date=2012-12-21T00:00:00
-file,whisper_from_inside/descript.txt257ca07dc2d740dea9f9403e7f3ae923size=1671date=2012-12-21T00:00:00
+file,whisper_from_inside/descript.txt9c51ab72eb98794af7f2164630f3dfb2size=1669date=2012-12-21T00:00:00
 file,whisper_from_inside/online0.png2c09cd5e8875fea59ae3c513a6e5f3a6size=129date=2012-12-21T00:00:00
 file,whisper_from_inside/online1.png8ee186896d6460aa3adefea4ecb1802bsize=131date=2012-12-21T00:00:00
 file,whisper_from_inside/online2.png0fa539ad176a08181be83c7f046a0289size=133date=2012-12-21T00:00:00
