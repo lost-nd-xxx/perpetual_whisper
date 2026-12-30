@@ -4,10 +4,10 @@ name,whisper from inside
 
 craftman,lost_nd_xxx
 craftmanw,ろすえん
-craftmanurl,http://lnx.flop.jp/
+craftmanurl,https://lnx.flop.jp/
 
 recommended.ghost,パペチュアル・ウィスパー
-recommended.ghost.path,perpetual_gemini_whisper
+recommended.ghost.path,lnx_perpetual_whisper
 
 windowposition.limit,0
 // overlay_outside_balloon,1

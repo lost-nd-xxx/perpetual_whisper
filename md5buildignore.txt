@@ -31,3 +31,5 @@ XtraStuf.mac/
 /ghost/master/satori_savebackup.txt
 /ghost/master/profile/
 /shell/master/profile/
+developer_options.txt
+ghost/master/yaya_variable.cfg
